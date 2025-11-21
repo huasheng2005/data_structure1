@@ -1,0 +1,40 @@
+Student Id = 1200233
+Name = Matt Damon
+course = CS
+Phone Number = 790-3233
+
+Student Id = 1201237
+Name = Ben Affleck
+course = IA
+Phone Number = 432-4579
+
+Student Id = 1300899
+Name = Salma Hayek
+course = IB
+Phone Number = 790-0000
+
+Student Id = 1203941
+Name = Daniel Craig
+course = CS
+Phone Number = 790-0001
+
+Student Id = 1354910
+Name = Emma Watson
+course = IA
+Phone Number = 690-0002
+
+Student Id = 1289301
+Name = Chris Evans
+course = CS
+Phone Number = 990-0003
+
+Student Id = 1388903
+Name = Natalie Portman
+course = CT
+Phone Number = 490-0004
+
+Student Id = 1201204
+Name = Tom Hiddleston
+course = CN
+Phone Number = 590-0005
+
